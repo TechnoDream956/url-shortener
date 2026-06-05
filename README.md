@@ -59,5 +59,10 @@ aws lambda update-function-code --function-name url-shortener-stats --zip-file f
 ## Project Structure
 ## Author
 
-**Arpit Sehrawat** — [@TechnoDream956](https://github.com/TechnoDream956)  
-Bennett University | Cloud & Backend Developer
+Arpit Sehrawat — @TechnoDream956
+
+Bennett University
+
+AI • Cloud • Backend • Full-Stack Development
+
+
